@@ -1,4 +1,3 @@
-## Installation
 Zip package can be downloaded on [GitHub](https://github.com/SamRevolt/HdReloaded/releases)
 
 1. Unpack the files anywhere you like.  
